@@ -1,0 +1,12 @@
+name: Raízes Local
+values:
+  - key: baseUrl
+    value: ''
+  - key: tokenCliente
+    value: ''
+  - key: tokenGerente
+    value: ''
+  - key: tokenCozinha
+    value: ''
+  - key: pedidoId
+    value: ''
